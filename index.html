@@ -390,8 +390,8 @@
           desc: "建立第一眼体面，缓和社区摩擦",
           tip: "* 含商务办公物料与入户公区触点统一视觉规范及温情文案适配",
           items: [
-            { id: "m1-1", name: "合同书封面设计", sub: "签约仪式感与法务质感", price: 1000, img: "1.png" },
-            { id: "m1-2", name: "报价单封面设计", sub: "预算提案专业度建立", price: 1000, img: "2.png" },
+            { id: "m1-1", name: "合同书封面设计", sub: "签约仪式感与法务质感", price: 1000, img: "" },
+            { id: "m1-2", name: "报价单封面设计", sub: "预算提案专业度建立", price: 1000, img: "" },
             { id: "m1-3", name: "设计方案PPT首尾页", sub: "全案汇报统一视觉门面", price: 1000, img: "" },
             { id: "m1-4", name: "施工图纸封面", sub: "工程交底与图册归档规范", price: 1000, img: "" },
             { id: "m1-5", name: "团队工牌设计", sub: "设计师/项目经理身份标识", price: 500, img: "" },
@@ -400,7 +400,7 @@
             { id: "m1-8", name: "品牌手提袋设计", sub: "客户资料/伴手礼体面传递", price: 1000, img: "" },
             { id: "m1-9", name: "楼道(公区)/电梯/消防通道保护", sub: "邻里致歉提示与公区防刮", price: 1500, img: "" },
             { id: "m1-10", name: "大门外墙与入户门形象防护", sub: "门外墙(1000)+入户门(1000)", price: 2000, img: "" },
-            { id: "m1-11", name: "开工仪式主背景视觉设计", sub: "品牌定制开工合影视觉墙", price: 1500, img: "kaigong.png" }
+            { id: "m1-11", name: "开工仪式主背景视觉设计", sub: "品牌定制开工合影视觉墙", price: 1500, img: "" }
           ]
         },
         {
@@ -737,4 +737,52 @@
 
       // 模块筛选
       document.getElementById("filterRow").addEventListener("click", function (e) {
-        var btn = e
+        var btn = e.target.closest("button[data-filter]");
+        if (!btn) return;
+        var f = btn.getAttribute("data-filter");
+        var btns = document.querySelectorAll("#filterRow button[data-filter]");
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].className = btns[i].getAttribute("data-filter") === f ? "btn active" : "btn";
+        }
+        var panels = document.querySelectorAll(".mod-panel");
+        for (var j = 0; j < panels.length; j++) {
+          var pid = panels[j].id.replace("panel-", "");
+          panels[j].className = (f === "all" || f === pid) ? "mod-panel" : "mod-panel hide-panel";
+        }
+      });
+
+      function setAll(val) {
+        for (var i = 0; i < ALL.length; i++) checkedMap[ALL[i].id] = val;
+        refreshAll();
+      }
+
+      document.getElementById("btnAllOn").addEventListener("click", function () { setAll(true); });
+      document.getElementById("btnAllOff").addEventListener("click", function () { setAll(false); });
+      document.getElementById("barClear").addEventListener("click", function () { setAll(false); });
+
+      document.getElementById("btnOpenSheet").addEventListener("click", showSheet);
+      document.getElementById("barSheet").addEventListener("click", showSheet);
+
+      function hideSheet() { document.getElementById("sheetMask").className = "sheet-mask"; }
+      document.getElementById("sheetClose").addEventListener("click", hideSheet);
+      document.getElementById("btnClose2").addEventListener("click", hideSheet);
+
+      document.getElementById("btnCopy").addEventListener("click", function () {
+        var txt = getSummaryText();
+        var msg = document.getElementById("copyMsg");
+        var ta = document.getElementById("plainTextArea");
+        if (ta) { ta.focus(); ta.select(); }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(function () {
+            msg.innerHTML = "已复制报价文本，可直接粘贴发送！";
+          }, function () {
+            msg.innerHTML = "已选中上方文本，请长按复制发送。";
+          });
+        } else {
+          msg.innerHTML = "已选中上方文本，请长按复制发送。";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
