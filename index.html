@@ -2,1149 +2,739 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>上海亭外品牌设计有限公司 · 品牌全案与精工工地形象升级报价单（2027）</title>
   <style>
-    :root {
-      --bg-page: #F6F5F2;
-      --bg-card: #FFFFFF;
-      --bg-subtle: #F1EFEA;
-      --bg-accent-soft: #FDF7F3;
-      --ink-dark: #1E2022;
-      --ink-sub: #2A2D30;
-      --ink-body: #4A4843;
-      --ink-muted: #78756E;
-      --border: #E2DFD7;
-      --border-soft: #EFECE6;
-      --accent: #C86D3B;
-      --accent-hover: #B15B2C;
-      --accent-light: #F3A678;
-      --success: #2D6A4F;
-      --success-bg: #ECFDF3;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 
     body {
-      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-      background: var(--bg-page);
-      color: var(--ink-body);
-      line-height: 1.55;
-      padding-bottom: 112px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+      background-color: #F6F5F2;
+      color: #4A4843;
+      line-height: 1.5;
+      padding-bottom: 110px;
+      -webkit-text-size-adjust: 100%;
     }
 
-    .num {
-      font-family: "DIN Alternate", "Helvetica Neue", Arial, sans-serif;
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* 页眉 */
     .header {
-      background: var(--ink-dark);
-      color: #fff;
-      border-bottom: 4px solid var(--accent);
-      padding: 32px 24px;
+      background-color: #1E2022;
+      color: #FFFFFF;
+      border-bottom: 4px solid #C86D3B;
+      padding: 22px 16px;
     }
 
-    .header-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .header-en {
-      font-size: 12px;
-      letter-spacing: 1.5px;
-      color: #A0A4A8;
-      margin-bottom: 8px;
-    }
-
-    .header h1 {
-      font-size: 28px;
-      font-weight: 600;
-      letter-spacing: 1.5px;
-      margin-bottom: 8px;
-    }
-
-    .header-sub {
-      font-size: 14px;
-      color: var(--accent-light);
-    }
+    .header-en { font-size: 11px; letter-spacing: 1px; color: #A0A4A8; margin-bottom: 6px; }
+    .header h1 { font-size: 21px; font-weight: 600; line-height: 1.35; margin-bottom: 6px; }
+    .header-sub { font-size: 13px; color: #F3A678; margin-bottom: 14px; }
 
     .meta-box {
-      background: var(--ink-sub);
+      background-color: #2A2D30;
       border: 1px solid #3E4246;
       border-radius: 6px;
-      padding: 14px 18px;
-      font-size: 12.5px;
+      padding: 12px 14px;
+      font-size: 12px;
       line-height: 1.75;
-      min-width: 240px;
     }
 
-    .meta-box span.label { color: #A0A4A8; }
-    .meta-box span.highlight { color: var(--accent-light); font-weight: 600; }
+    .meta-label { color: #A0A4A8; }
+    .meta-val { color: #F3A678; font-weight: 600; }
 
-    /* 主容器 */
-    .container {
-      max-width: 1180px;
-      margin: 28px auto 0;
-      padding: 0 24px;
-    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 18px 14px 0; }
+    .sec-title { font-size: 16px; font-weight: 700; color: #1E2022; margin-bottom: 4px; }
+    .sec-note { font-size: 12px; color: #78756E; padding-bottom: 10px; margin-bottom: 14px; border-bottom: 1px solid #E2DFD7; }
 
-    .section-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-title {
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--ink-dark);
-    }
-
-    .section-note {
-      font-size: 12.5px;
-      color: var(--ink-muted);
-    }
-
-    /* 四大模块概览卡片 */
-    .overview-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-bottom: 32px;
-    }
-
-    @media (max-width: 960px) {
-      .overview-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 560px) {
-      .overview-grid { grid-template-columns: 1fr; }
-    }
-
-    .mod-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--ink-dark);
+    /* 四大模块卡片 */
+    .overview-list { margin-bottom: 24px; }
+    .ov-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E2DFD7;
+      border-left: 4px solid #1E2022;
       border-radius: 6px;
-      padding: 16px 18px;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
-    }
-
-    .mod-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(30, 32, 34, 0.06);
-      border-left-color: var(--accent);
-    }
-
-    .mod-tag {
-      font-size: 11px;
-      letter-spacing: 1px;
-      color: var(--ink-muted);
-      font-weight: 600;
-    }
-
-    .mod-card h3 {
-      font-size: 16px;
-      color: var(--ink-dark);
-      margin: 4px 0 6px;
-    }
-
-    .mod-card p {
-      font-size: 12.5px;
-      color: var(--ink-muted);
+      padding: 14px 15px;
       margin-bottom: 10px;
     }
+    .ov-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .ov-code { font-size: 11px; color: #78756E; font-weight: 600; }
+    .ov-badge { font-size: 12px; background-color: #F1EFEA; color: #1E2022; padding: 2px 9px; border-radius: 99px; font-weight: 600; }
+    .ov-name { font-size: 15px; font-weight: 700; color: #1E2022; margin-bottom: 3px; }
+    .ov-desc { font-size: 12px; color: #78756E; margin-bottom: 8px; }
+    .ov-price { font-size: 14px; font-weight: 700; color: #C86D3B; }
 
-    .mod-stat {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 13px;
-      padding-top: 8px;
-      border-top: 1px dashed var(--border);
-    }
-
-    .mod-stat .price {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--accent);
-    }
-
-    .mod-stat .picked {
-      font-size: 12px;
-      color: var(--ink-dark);
-      background: var(--bg-subtle);
-      padding: 2px 8px;
-      border-radius: 999px;
-    }
-
-    /* 工具栏 */
-    .toolbar {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+    /* 操作栏 */
+    .ctrl-box {
+      background-color: #FFFFFF;
+      border: 1px solid #E2DFD7;
       border-radius: 6px;
-      padding: 12px 16px;
-      margin-bottom: 18px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      padding: 12px;
+      margin-bottom: 16px;
     }
-
-    .filter-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .action-row { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .btn {
-      border: 1px solid var(--border);
-      background: var(--bg-card);
-      color: var(--ink-dark);
+      appearance: none;
+      -webkit-appearance: none;
+      border: 1px solid #DCD9D0;
+      background-color: #FFFFFF;
+      color: #1E2022;
       font-size: 12.5px;
-      padding: 6px 12px;
-      border-radius: 4px;
+      padding: 8px 11px;
+      border-radius: 5px;
       cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .btn:hover { border-color: var(--ink-dark); }
-    .btn.active {
-      background: var(--ink-dark);
-      color: #fff;
-      border-color: var(--ink-dark);
-    }
-
-    .btn-accent {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-    .btn-accent:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
-
-    /* 模块明细区 */
-    .modules-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      margin-bottom: 32px;
-    }
-
-    @media (max-width: 900px) {
-      .modules-grid { grid-template-columns: 1fr; }
-    }
-
-    .module-panel {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .module-panel.hidden { display: none; }
-
-    .panel-head {
-      background: var(--ink-sub);
-      color: #fff;
-      padding: 12px 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .panel-head-title {
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .panel-head-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 12.5px;
-    }
-
-    .panel-subtotal {
-      color: var(--accent-light);
-      font-weight: 700;
-      font-size: 14px;
-    }
-
-    .mini-toggle {
-      background: rgba(255,255,255,0.12);
-      color: #fff;
-      border: none;
-      border-radius: 3px;
-      padding: 3px 8px;
-      font-size: 11.5px;
-      cursor: pointer;
-    }
-    .mini-toggle:hover { background: rgba(255,255,255,0.22); }
-
-    .item-table-head {
-      display: grid;
-      grid-template-columns: 32px 1fr 135px 82px;
-      gap: 8px;
-      padding: 8px 14px;
-      background: var(--bg-subtle);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--ink-muted);
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .item-row {
-      display: grid;
-      grid-template-columns: 32px 1fr 135px 82px;
-      gap: 8px;
-      align-items: center;
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--border-soft);
-      cursor: pointer;
-      transition: background 0.12s ease;
-      font-size: 12.5px;
-    }
-
-    .item-row:last-of-type { border-bottom: none; }
-    .item-row:hover { background: #FAF9F6; }
-    .item-row.selected { background: var(--bg-accent-soft); }
-
-    .item-row input[type="checkbox"] {
-      width: 16px;
-      height: 16px;
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-
-    .item-name {
-      color: var(--ink-dark);
       font-weight: 500;
     }
+    .btn.active { background-color: #1E2022; color: #FFFFFF; border-color: #1E2022; }
+    .btn-main { background-color: #C86D3B; color: #FFFFFF; border-color: #C86D3B; flex: 1 1 140px; font-weight: 600; }
+    .btn-sec { flex: 1 1 90px; }
 
-    .item-desc {
-      color: var(--ink-muted);
-      font-size: 12px;
-      text-align: right;
-    }
-
-    .item-price {
-      text-align: right;
-      font-weight: 600;
-      color: var(--ink-dark);
-      font-size: 13px;
-    }
-
-    @media (max-width: 540px) {
-      .item-table-head { display: none; }
-      .item-row {
-        grid-template-columns: 28px 1fr auto;
-      }
-      .item-desc {
-        grid-column: 2 / 4;
-        text-align: left;
-        margin-top: 2px;
-      }
-    }
-
-    .panel-tip {
-      margin-top: auto;
-      padding: 10px 14px;
-      background: #FAF9F6;
-      border-top: 1px solid var(--border-soft);
-      font-size: 11.5px;
-      color: var(--ink-muted);
-    }
-
-    /* 增值权益区 */
-    .gifts-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+    /* 模块面板 */
+    .mod-panel {
+      background-color: #FFFFFF;
+      border: 1px solid #E2DFD7;
       border-radius: 6px;
-      padding: 18px;
-      margin-bottom: 32px;
+      overflow: hidden;
+      margin-bottom: 18px;
     }
+    .mod-panel.hide-panel { display: none; }
 
-    @media (max-width: 960px) {
-      .gifts-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 540px) {
-      .gifts-grid { grid-template-columns: 1fr; }
-    }
-
-    .gift-badge {
-      display: inline-block;
-      background: var(--accent);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 2px 7px;
-      border-radius: 3px;
-      margin-bottom: 6px;
-    }
-
-    .gift-item h4 {
-      font-size: 13.5px;
-      color: var(--ink-dark);
-      margin-bottom: 6px;
-    }
-
-    .gift-item p {
-      font-size: 12px;
-      color: var(--ink-muted);
-    }
-
-    /* 底部说明与结算 */
-    .bottom-grid {
-      display: grid;
-      grid-template-columns: 1.35fr 1fr;
-      gap: 20px;
-      margin-bottom: 24px;
-    }
-
-    @media (max-width: 860px) {
-      .bottom-grid { grid-template-columns: 1fr; }
-    }
-
-    .terms-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 20px;
-    }
-
-    .terms-card h3 {
-      font-size: 15px;
-      color: var(--ink-dark);
-      padding-bottom: 10px;
-      margin-bottom: 12px;
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .terms-list {
-      list-style: none;
-      font-size: 12.5px;
-      color: var(--ink-body);
-    }
-
-    .terms-list li {
-      margin-bottom: 8px;
-      padding-left: 4px;
-    }
-
-    .terms-list strong { color: var(--ink-dark); }
-
-    .summary-card {
-      background: var(--ink-dark);
-      color: #fff;
-      border-radius: 6px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .summary-en {
-      font-size: 11.5px;
-      letter-spacing: 1.2px;
-      color: #A0A4A8;
-      margin-bottom: 4px;
-    }
-
-    .summary-card h3 {
-      font-size: 18px;
-      padding-bottom: 12px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid #36393D;
-    }
-
-    .calc-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 13px;
-      margin-bottom: 10px;
-      color: #D1D5DB;
-    }
-
-    .calc-row .strike {
-      text-decoration: line-through;
-      color: #9CA3AF;
-      font-size: 15px;
-    }
-
-    .calc-row .discount {
-      color: var(--accent-light);
-      font-weight: 600;
-      font-size: 15px;
-    }
-
-    .calc-divider {
-      border-top: 1px solid #36393D;
-      margin: 12px 0 14px;
-    }
-
-    .total-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 10px;
-    }
-
-    .total-label {
-      font-size: 14.5px;
-      font-weight: 600;
-    }
-
-    .total-amount {
-      font-size: 34px;
-      font-weight: 700;
-      color: var(--accent);
-    }
-
-    .bundle-hint {
-      margin-top: 12px;
-      padding: 8px 12px;
+    .mod-head { background-color: #2A2D30; color: #FFFFFF; padding: 12px 14px; }
+    .mod-head-title { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+    .mod-head-bar { display: flex; justify-content: space-between; align-items: center; }
+    .mod-sub { font-size: 13px; color: #F3A678; font-weight: 700; }
+    .mod-all-btn {
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: rgba(255, 255, 255, 0.18);
+      color: #FFFFFF;
+      border: none;
       border-radius: 4px;
-      background: rgba(255, 255, 255, 0.06);
-      font-size: 12px;
-      color: #E5E7EB;
-    }
-
-    .bundle-hint.full-bundle {
-      background: rgba(45, 106, 79, 0.28);
-      color: #A7F3D0;
-    }
-
-    /* 吸底实时计价栏 */
-    .sticky-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(30, 32, 34, 0.96);
-      backdrop-filter: blur(8px);
-      color: #fff;
-      border-top: 2px solid var(--accent);
-      padding: 12px 24px;
-      z-index: 100;
-      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.16);
-    }
-
-    .sticky-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .sticky-info {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 14px;
-      font-size: 13px;
-    }
-
-    .sticky-count strong { color: var(--accent-light); font-size: 15px; }
-    .sticky-total strong { color: var(--accent); font-size: 22px; margin-left: 4px; }
-
-    .sticky-actions {
-      display: flex;
-      gap: 8px;
-    }
-
-    .btn-ghost {
-      background: transparent;
-      color: #E5E7EB;
-      border: 1px solid #4B5056;
-      padding: 7px 12px;
-      border-radius: 4px;
+      padding: 5px 10px;
       font-size: 12px;
       cursor: pointer;
     }
-    .btn-ghost:hover { border-color: #fff; color: #fff; }
 
-    /* 弹窗清单预览 */
-    .modal-backdrop {
+    /* 单项勾选行 + 缩略图 */
+    .select-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-bottom: 1px solid #EFECE6;
+      background-color: #FFFFFF;
+      cursor: pointer;
+    }
+    .select-item:last-of-type { border-bottom: none; }
+    .select-item.is-checked { background-color: #FDF7F3; }
+
+    .item-l { display: flex; align-items: flex-start; flex: 1; padding-right: 8px; }
+    .custom-box {
+      width: 22px;
+      height: 22px;
+      min-width: 22px;
+      border: 2px solid #B5B0A6;
+      border-radius: 4px;
+      margin-right: 10px;
+      margin-top: 1px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #FFFFFF;
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .select-item.is-checked .custom-box { background-color: #C86D3B; border-color: #C86D3B; }
+
+    .item-title { display: block; font-size: 13.5px; font-weight: 600; color: #1E2022; }
+    .item-sub { display: block; font-size: 11.5px; color: #78756E; margin-top: 2px; }
+
+    .item-r { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+    .thumb-wrap {
+      position: relative;
+      width: 48px;
+      height: 48px;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid #DCD9D0;
+      background-color: #F6F5F2;
+      flex-shrink: 0;
+    }
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .thumb-badge {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(30, 32, 34, 0.78);
+      color: #FFFFFF;
+      font-size: 9px;
+      padding: 1px 4px;
+      line-height: 1.2;
+    }
+
+    .item-amt { font-size: 14px; font-weight: 700; color: #1E2022; white-space: nowrap; }
+    .mod-foot-tip { background-color: #FAF9F6; border-top: 1px solid #EFECE6; padding: 10px 14px; font-size: 11.5px; color: #78756E; }
+
+    /* 赠项与说明 */
+    .card-block { background-color: #FFFFFF; border: 1px solid #E2DFD7; border-radius: 6px; padding: 15px; margin-bottom: 20px; }
+    .gift-row { padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px dashed #E2DFD7; }
+    .gift-row:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: none; }
+    .gift-tag { display: inline-block; background-color: #C86D3B; color: #FFFFFF; font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 3px; margin-bottom: 4px; }
+    .gift-name { font-size: 14px; font-weight: 700; color: #1E2022; margin-bottom: 3px; }
+    .gift-txt { font-size: 12px; color: #6E6B64; }
+    .terms-p { font-size: 12.5px; margin-bottom: 8px; color: #4A4843; }
+    .terms-p strong { color: #1E2022; }
+
+    /* 汇总卡 */
+    .sum-box { background-color: #1E2022; color: #FFFFFF; border-radius: 6px; padding: 18px 16px; margin-bottom: 24px; }
+    .sum-title { font-size: 17px; font-weight: 700; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid #36393D; }
+    .sum-line { display: flex; justify-content: space-between; font-size: 13px; color: #D1D5DB; margin-bottom: 8px; }
+    .sum-discount { color: #F3A678; font-weight: 600; }
+    .sum-total-line { display: flex; justify-content: space-between; align-items: baseline; padding-top: 12px; margin-top: 10px; border-top: 1px solid #36393D; }
+    .sum-total-lbl { font-size: 13.5px; font-weight: 600; }
+    .sum-total-num { font-size: 28px; font-weight: 700; color: #C86D3B; }
+    .sum-note { margin-top: 12px; padding: 9px 11px; border-radius: 4px; background-color: rgba(255, 255, 255, 0.08); font-size: 12px; color: #E5E7EB; }
+    .sum-note.is-full { background-color: rgba(45, 106, 79, 0.35); color: #A7F3D0; }
+
+    /* 固定底部栏 */
+    .fixed-bar { position: fixed; left: 0; right: 0; bottom: 0; background-color: #1E2022; color: #FFFFFF; border-top: 2px solid #C86D3B; padding: 10px 14px; z-index: 99; }
+    .fixed-stats { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; margin-bottom: 8px; }
+    .fixed-stats strong { color: #C86D3B; font-size: 19px; }
+    .fixed-btns { display: flex; gap: 8px; }
+    .btn-dark-ghost { appearance: none; -webkit-appearance: none; background-color: transparent; color: #E5E7EB; border: 1px solid #4E5359; border-radius: 5px; padding: 7px 12px; font-size: 12.5px; cursor: pointer; }
+
+    /* 清单面板 */
+    .sheet-mask { position: fixed; inset: 0; background-color: rgba(0, 0, 0, 0.65); display: none; align-items: flex-end; z-index: 200; }
+    .sheet-mask.show { display: flex; }
+    .sheet-panel { background-color: #FFFFFF; color: #1E2022; width: 100%; max-height: 82vh; border-radius: 12px 12px 0 0; display: flex; flex-direction: column; overflow: hidden; }
+    .sheet-head { background-color: #1E2022; color: #FFFFFF; padding: 13px 16px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 600; }
+    .sheet-body { padding: 14px 16px; overflow-y: auto; -webkit-overflow-scrolling: touch; font-size: 13px; }
+    .picked-row { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px dashed #E2DFD7; }
+    .sheet-foot { background-color: #F1EFEA; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .copy-msg { width: 100%; font-size: 12px; color: #2D6A4F; font-weight: 600; }
+    .copy-area { width: 100%; height: 110px; margin-top: 10px; padding: 8px; font-size: 12px; border: 1px solid #DCD9D0; border-radius: 4px; background-color: #FAF9F6; color: #1E2022; }
+
+    /* 大图预览遮罩 */
+    .img-lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.55);
+      background-color: rgba(0, 0, 0, 0.85);
       display: none;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       padding: 20px;
-      z-index: 200;
+      z-index: 300;
     }
-    .modal-backdrop.open { display: flex; }
-
-    .modal-box {
-      background: #fff;
-      color: var(--ink-dark);
-      width: 100%;
-      max-width: 640px;
-      max-height: 82vh;
-      border-radius: 8px;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
+    .img-lightbox.show { display: flex; }
+    .img-lightbox img {
+      max-width: 100%;
+      max-height: 75vh;
+      border-radius: 6px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+      background-color: #FFFFFF;
     }
-
-    .modal-head {
-      padding: 16px 20px;
-      background: var(--ink-dark);
-      color: #fff;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .modal-body {
-      padding: 18px 20px;
-      overflow-y: auto;
+    .lightbox-caption {
+      color: #FFFFFF;
       font-size: 13px;
+      margin-top: 12px;
+      text-align: center;
     }
-
-    .picked-list-item {
-      display: flex;
-      justify-content: space-between;
-      padding: 7px 0;
-      border-bottom: 1px dashed var(--border);
-    }
-
-    .modal-foot {
-      padding: 14px 20px;
-      background: var(--bg-subtle);
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-    }
-
-    .copy-feedback {
-      font-size: 12px;
-      color: var(--success);
-      margin-right: auto;
-      align-self: center;
-      font-weight: 600;
-    }
-
-    @media print {
-      .sticky-bar, .toolbar, .mini-toggle { display: none !important; }
-      body { padding-bottom: 0; background: #fff; }
+    .lightbox-close {
+      margin-top: 14px;
+      background-color: #C86D3B;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 20px;
+      padding: 7px 22px;
+      font-size: 13px;
+      cursor: pointer;
     }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <div>
-        <div class="header-en">SHANGHAI TINGWAI BRAND DESIGN CO., LTD. &nbsp;|&nbsp; 2027 INTERACTIVE QUOTATION</div>
-        <h1>品牌全案与精工工地形象升级 · 专项设计报价单</h1>
-        <div class="header-sub">将施工现场转化为“信任展场” —— 支持客户自由勾选单项或四大模块，实时核算设计预算</div>
-      </div>
-      <div class="meta-box">
-        <div><span class="label">报价单位：</span>上海亭外品牌设计有限公司</div>
-        <div><span class="label">报价有效期：</span>2027年01月 - 12月</div>
-        <div><span class="label">计价标准：</span><span class="highlight">人民币（CNY / 不含税）</span></div>
-      </div>
+  <div class="header">
+    <div class="header-en">SHANGHAI TINGWAI BRAND DESIGN CO., LTD. | 2027</div>
+    <h1>品牌全案与精工工地形象升级 · 专项设计报价单</h1>
+    <div class="header-sub">将施工现场转化为“信任展场” —— 支持直接点击勾选单项及查看示意配图</div>
+    <div class="meta-box">
+      <div><span class="meta-label">报价单位：</span>上海亭外品牌设计有限公司</div>
+      <div><span class="meta-label">报价有效期：</span>2027年01月 - 12月</div>
+      <div><span class="meta-label">计价标准：</span><span class="meta-val">人民币（CNY / 不含税）</span></div>
     </div>
-  </header>
+  </div>
 
-  <main class="container">
-    <!-- 01 交付体系总览 -->
-    <div class="section-head">
-      <div class="section-title">01 / 交付体系总览（点击下方勾选框或模块按钮自由搭配）</div>
-      <div class="section-note">全套共 35 项计费设计条目（单品逐项累计 ¥39,500 · 四大模块整包优惠价 ¥32,600）</div>
-    </div>
+  <div class="wrap">
+    <div class="sec-title">01 / 交付体系总览</div>
+    <div class="sec-note">全套共 43 项计费设计条目（单品逐项累计 ¥39,500 · 四大模块整包优惠价 ¥32,600）</div>
+    <div class="overview-list" id="overviewList"></div>
 
-    <section class="overview-grid" id="overviewGrid"></section>
+    <div class="sec-title">02 / 分模块设计细项勾选</div>
+    <div class="sec-note">点击条目文字勾选/取消；带小图的条目点击右侧缩略图可放大查看示意</div>
 
-    <!-- 02 分模块设计细项 -->
-    <div class="section-head">
-      <div class="section-title">02 / 分模块设计细项与交互式计费清单</div>
-      <div class="section-note">* 所有单价均包含版面视觉设计、品牌规范适配及可印刷源文件交付</div>
-    </div>
-
-    <div class="toolbar">
-      <div class="filter-group" id="filterGroup">
-        <button class="btn active" data-filter="all">全部模块</button>
-        <button class="btn" data-filter="m1">模块一：门户与邻里</button>
-        <button class="btn" data-filter="m2">模块二：全屋成品防护</button>
-        <button class="btn" data-filter="m3">模块三：秩序与安全</button>
-        <button class="btn" data-filter="m4">模块四：工艺与进度</button>
+    <div class="ctrl-box">
+      <div class="filter-row" id="filterRow">
+        <button type="button" class="btn active" data-filter="all">全部模块</button>
+        <button type="button" class="btn" data-filter="m1">模块一</button>
+        <button type="button" class="btn" data-filter="m2">模块二</button>
+        <button type="button" class="btn" data-filter="m3">模块三</button>
+        <button type="button" class="btn" data-filter="m4">模块四</button>
       </div>
-      <div class="filter-group">
-        <button class="btn btn-accent" id="btnSelectAll">一键全选（享整包优惠）</button>
-        <button class="btn" id="btnClearAll">清空已选</button>
-        <button class="btn" id="btnPreview">查看已选清单</button>
+      <div class="action-row">
+        <button type="button" class="btn btn-main" id="btnAllOn">一键全选（享整包优惠）</button>
+        <button type="button" class="btn btn-sec" id="btnAllOff">清空已选</button>
+        <button type="button" class="btn btn-sec" id="btnOpenSheet">已选清单</button>
       </div>
     </div>
 
-    <section class="modules-grid" id="modulesGrid"></section>
+    <div id="modulesContainer"></div>
 
-    <!-- 03 整包专属增值权益 -->
-    <div class="section-head">
-      <div class="section-title">03 / 整包合作专属免费增值交付（提升落地效果 · 不额外计费）</div>
-      <div class="section-note">选购整包或核心组合即可同步享受标准规范赋能</div>
+    <div class="sec-title">03 / 整包合作专属免费增值交付</div>
+    <div class="sec-note">提升落地效果 · 不额外计费</div>
+    <div class="card-block">
+      <div class="gift-row">
+        <span class="gift-tag">赠项 01</span>
+        <div class="gift-name">《工地视觉点位交底指引》</div>
+        <div class="gift-txt">明确门贴距地高度、保护膜留边尺寸及展架摆放规范，确保施工团队执行不走样。</div>
+      </div>
+      <div class="gift-row">
+        <span class="gift-tag">赠项 02</span>
+        <div class="gift-name">品牌温度文案定制梳理</div>
+        <div class="gift-txt">结合品牌调性撰写克制有温度的入户门贴、邻里致歉及工艺提示语，拒绝生硬套版。</div>
+      </div>
+      <div class="gift-row">
+        <span class="gift-tag">赠项 03</span>
+        <div class="gift-name">可复用模块化模板整理</div>
+        <div class="gift-txt">提供可替换项目名称、负责人、日期的编辑文件，后续新开工地可低成本快速复用。</div>
+      </div>
+      <div class="gift-row">
+        <span class="gift-tag">赠项 04</span>
+        <div class="gift-name">印刷材质与工艺打样建议</div>
+        <div class="gift-txt">标注 KT 板、中空板、抗 UV 膜及四色印刷参数规范，协助对接制作端精准落地。</div>
+      </div>
     </div>
 
-    <section class="gifts-grid">
-      <div class="gift-item">
-        <span class="gift-badge">赠项 01</span>
-        <h4>《工地视觉点位交底指引》</h4>
-        <p>明确门贴距地高度、保护膜留边尺寸及展架摆放规范，确保施工团队执行不走样。</p>
-      </div>
-      <div class="gift-item">
-        <span class="gift-badge">赠项 02</span>
-        <h4>品牌温度文案定制梳理</h4>
-        <p>结合品牌调性撰写克制有温度的入户门贴、邻里致歉及工艺提示语，拒绝生硬套版。</p>
-      </div>
-      <div class="gift-item">
-        <span class="gift-badge">赠项 03</span>
-        <h4>可复用模块化模板整理</h4>
-        <p>提供可替换项目名称、负责人、日期的编辑文件，后续新开工地可低成本快速复用。</p>
-      </div>
-      <div class="gift-item">
-        <span class="gift-badge">赠项 04</span>
-        <h4>印刷材质与工艺打样建议</h4>
-        <p>标注 KT 板、中空板、抗 UV 膜及四色印刷参数规范，协助对接制作端精准落地。</p>
-      </div>
-    </section>
+    <div class="sec-title">04 / 合作条款与动态费用汇总</div>
+    <div class="sec-note">根据当前勾选明细自动更新</div>
 
-    <!-- 04 费用汇总与签约条款 -->
-    <div class="section-head">
-      <div class="section-title">04 / 动态费用汇总与合作说明</div>
-      <div class="section-note">根据当前勾选明细自动更新</div>
+    <div class="card-block">
+      <p class="terms-p">1. <strong>设计修改与定稿：</strong>每项设计均包含 2 轮免费细节微调，确保版式与品牌 VI 高度契合。</p>
+      <p class="terms-p">2. <strong>最终交付文件：</strong>定稿后统一打包交付高清印刷级矢量源文件（AI / CDR / PDF）及预览图集。</p>
+      <p class="terms-p">3. <strong>灵活增减机制：</strong>支持按实际需求勾选单项或局部替换，也可在整包基础上按单项标准价扣减或等额替换。</p>
+      <p class="terms-p">4. <strong>税费与制作说明：</strong>本报价为纯设计服务费（不含税，如需开票税点按实际税率另计）；不含实物印刷及现场安装制作费。</p>
+      <p class="terms-p">5. <strong>长期合作权益：</strong>年度内后续新增工地独立定制项目（如专属别墅开工背景），享老客户 8.5 折专享价。</p>
     </div>
 
-    <section class="bottom-grid">
-      <div class="terms-card">
-        <h3>交付标准与合作条款说明</h3>
-        <ul class="terms-list">
-          <li>1. <strong>设计修改与定稿：</strong>每项设计均包含 2 轮免费细节微调，确保版式与品牌 VI 高度契合。</li>
-          <li>2. <strong>最终交付文件：</strong>定稿后统一打包交付高清印刷级矢量源文件（AI / CDR / PDF）及预览图集。</li>
-          <li>3. <strong>灵活增减机制：</strong>支持按实际需求勾选单项或局部替换，也可在整包基础上按单项标准价扣减或等额替换。</li>
-          <li>4. <strong>税费与制作说明：</strong>本报价为纯设计服务费（不含税，如需开票税点按实际税率另计）；不含实物印刷及现场安装制作费。</li>
-          <li>5. <strong>长期合作权益：</strong>年度内后续新增工地独立定制项目（如专属别墅开工背景），享老客户 8.5 折专享价。</li>
-        </ul>
+    <div class="sum-box">
+      <div class="sum-title">当前勾选预算测算</div>
+      <div class="sum-line"><span>已选项目数量：</span><span id="sumCount">0 项</span></div>
+      <div class="sum-line"><span>已选单项累计原价：</span><span id="sumRaw">¥ 0</span></div>
+      <div class="sum-line"><span>整包组合专项减免（全选四大模块立减）：</span><span class="sum-discount" id="sumDiscount">- ¥ 0</span></div>
+      <div class="sum-total-line">
+        <span class="sum-total-lbl">当前预估设计费（不含税）：</span>
+        <span class="sum-total-num" id="sumFinal">¥ 0</span>
       </div>
-
-      <div class="summary-card">
-        <div>
-          <div class="summary-en">INTERACTIVE INVESTMENT SUMMARY</div>
-          <h3>当前勾选预算测算</h3>
-
-          <div class="calc-row">
-            <span>已选项目数量：</span>
-            <span class="num" id="sumCount">0 项</span>
-          </div>
-
-          <div class="calc-row">
-            <span>已选单项累计原价：</span>
-            <span class="num" id="sumRaw">¥ 0</span>
-          </div>
-
-          <div class="calc-row">
-            <span>整包组合专项减免（全选四大模块立减）：</span>
-            <span class="num discount" id="sumDiscount">- ¥ 0</span>
-          </div>
-
-          <div class="calc-divider"></div>
-
-          <div class="total-row">
-            <span class="total-label">当前预估设计费（不含税）：</span>
-            <span class="num total-amount" id="sumFinal">¥ 0</span>
-          </div>
-        </div>
-
-        <div class="bundle-hint" id="bundleHint">
-          提示：全选全部四大模块，即可触发 <strong>¥32,600</strong> 整包组合优惠价（较单项累计 ¥39,500 立省 ¥6,900）。
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- 吸底实时计价栏 -->
-  <div class="sticky-bar">
-    <div class="sticky-inner">
-      <div class="sticky-info">
-        <span class="sticky-count">已选 <strong class="num" id="stickyCount">0</strong> 项</span>
-        <span class="sticky-raw">单项小计：<span class="num" id="stickyRaw">¥0</span></span>
-        <span class="sticky-total">预估合计（不含税）：<strong class="num" id="stickyFinal">¥0</strong></span>
-      </div>
-      <div class="sticky-actions">
-        <button class="btn-ghost" id="stickyClear">清空</button>
-        <button class="btn btn-accent" id="stickyPreview">确认并生成清单</button>
+      <div class="sum-note" id="sumNote">
+        提示：全选全部四大模块，即可触发 <strong>¥32,600</strong> 整包组合优惠价（较单项累计 ¥39,500 立省 ¥6,900）。
       </div>
     </div>
   </div>
 
-  <!-- 已选清单弹窗 -->
-  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
-    <div class="modal-box">
-      <div class="modal-head">
-        <strong>已选设计项目清单</strong>
-        <button class="mini-toggle" id="modalClose">关闭</button>
+  <div class="fixed-bar">
+    <div class="fixed-stats">
+      <span>已选 <strong id="barCount">0</strong> 项 · 单项 <span id="barRaw">¥0</span></span>
+      <span>预估：<strong id="barFinal">¥0</strong></span>
+    </div>
+    <div class="fixed-btns">
+      <button type="button" class="btn-dark-ghost" id="barClear">清空</button>
+      <button type="button" class="btn btn-main" id="barSheet">查看已选明细</button>
+    </div>
+  </div>
+
+  <div class="sheet-mask" id="sheetMask">
+    <div class="sheet-panel">
+      <div class="sheet-head">
+        <span>已选设计项目清单</span>
+        <button type="button" class="mod-all-btn" id="sheetClose">关闭</button>
       </div>
-      <div class="modal-body" id="modalBody"></div>
-      <div class="modal-foot">
-        <span class="copy-feedback" id="copyFeedback"></span>
-        <button class="btn" id="btnCopyText">复制报价文本</button>
-        <button class="btn btn-accent" onclick="window.print()">打印 / 另存 PDF</button>
+      <div class="sheet-body" id="sheetBody"></div>
+      <div class="sheet-foot">
+        <div class="copy-msg" id="copyMsg"></div>
+        <button type="button" class="btn btn-main" id="btnCopy">复制报价文本</button>
+        <button type="button" class="btn" id="btnClose2">继续勾选</button>
       </div>
     </div>
+  </div>
+
+  <!-- 点击缩略图放大预览层 -->
+  <div class="img-lightbox" id="imgLightbox">
+    <img id="lightboxImg" src="" alt="设计示意大图" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+    <button type="button" class="lightbox-close" id="lightboxClose">关闭预览</button>
   </div>
 
   <script>
-    const QUOTATION_DATA = [
-      {
-        id: "m1",
-        code: "MODULE 01",
-        title: "门户与邻里信任包",
-        fullTitle: "模块一：门户与邻里信任包（商务形象 + 入户与公区礼仪）",
-        subtitle: "建立第一眼体面，缓和社区摩擦",
-        tip: "* 含商务办公物料与入户公区触点统一视觉规范及温情文案适配",
-        items: [
-          { id: "m1-1", name: "合同书封面设计", desc: "签约仪式感与法务质感", price: 1000 },
-          { id: "m1-2", name: "报价单封面设计", desc: "预算提案专业度建立", price: 1000 },
-          { id: "m1-3", name: "设计方案PPT首尾页", desc: "全案汇报统一视觉门面", price: 1000 },
-          { id: "m1-4", name: "施工图纸封面", desc: "工程交底与图册归档规范", price: 1000 },
-          { id: "m1-5", name: "团队工牌设计", desc: "设计师/项目经理身份标识", price: 500 },
-          { id: "m1-6", name: "定制量房本设计", desc: "首次上门勘测专业道具", price: 1000 },
-          { id: "m1-7", name: "品牌文件袋设计", desc: "合同/验收单据收纳交付", price: 1000 },
-          { id: "m1-8", name: "品牌手提袋设计", desc: "客户资料/伴手礼体面传递", price: 1000 },
-          { id: "m1-9", name: "楼道(公区)/电梯/消防通道保护", desc: "邻里致歉提示与公区防刮", price: 1500 },
-          { id: "m1-10", name: "大门外墙与入户门形象防护", desc: "门外墙(1000)+入户门(1000)", price: 2000 },
-          { id: "m1-11", name: "开工仪式主背景视觉设计", desc: "品牌定制开工合影视觉墙", price: 1500 }
-        ]
-      },
-      {
-        id: "m2",
-        code: "MODULE 02",
-        title: "全屋成品与空间防护包",
-        fullTitle: "模块二：全屋成品与空间防护包（先护家再动工 · 精细防损）",
-        subtitle: "先护家再动工，降低磕碰与赔付",
-        tip: "* 覆盖从硬装进场至软装安装全周期成品防损触点，减少返工纠纷",
-        items: [
-          { id: "m2-1", name: "室内地面专属保护膜设计", desc: "地砖/木地板满铺防刮标识", price: 1500 img: "images/dimo.png" },
-          { id: "m2-2", name: "门窗玻璃抗UV保护膜设计", desc: "外窗品牌露出与防飞溅保护", price: 1000 },
-          { id: "m2-3", name: "户外地面保护（大门至入户）", desc: "庭院/入户动线专属防污铺装", price: 1000 },
-          { id: "m2-4", name: "电梯井及楼梯间立体保护", desc: "电梯井(500)+楼梯保护(500)", price: 1000 },
-          { id: "m2-5", name: "墙体阳角防撞护角条设计", desc: "L型高频搬运通道防磕碰", price: 500 },
-          { id: "m2-6", name: "门槛石专用保护条设计", desc: "过门石防重物碾压破损", price: 500 },
-          { id: "m2-7", name: "防撞门把手与缓冲防撞贴", desc: "门把手(500)+防撞贴(500)", price: 1000 },
-          { id: "m2-8", name: "家具/橱柜防尘保护膜", desc: "成品家具与定制柜体全包覆", price: 500 },
-          { id: "m2-9", name: "燃气表、暖气片专属保护罩", desc: "设备防尘且保持表盘可视", price: 500 },
-          { id: "m2-10", name: "下水及线管专用管堵保护", desc: "防异物堵塞与防臭密封标识", price: 300 },
-          { id: "m2-11", name: "定制粘贴胶带/警示带/水电标识线", desc: "接缝密封与1米水平控制线", price: 1000 }
-        ]
-      },
-      {
-        id: "m3",
-        code: "MODULE 03",
-        title: "现场秩序与安全管控包",
-        fullTitle: "模块三：现场秩序与安全管控包（规范工地 + 安全红线）",
-        subtitle: "标准化工地规范，严守安全红线",
-        tip: "* 统一红/绿/黑国标与品牌双语色阶，涵盖禁烟、佩戴安全帽、结构改造危险、儿童禁入及应急通道提示",
-        items: [
-          { id: "m3-1", name: "工地办公室四柜系统立面贴", desc: "文件/陈列/展示/生活柜(@500)", price: 2000 },
-          { id: "m3-2", name: "施工团队工服、马甲及安全帽VI", desc: "全套劳保着装品牌印花规范", price: 1500 },
-          { id: "m3-3", name: "工地临时办公桌布设计", desc: "现场图纸审阅与洽谈桌面", price: 500 },
-          { id: "m3-4", name: "移动式A字形安全警示牌", desc: "湿滑/施工作业动态警示", price: 500 },
-          { id: "m3-5", name: "分类临时垃圾桶视觉标识", desc: "建筑/生活垃圾日清分类指引", price: 500 },
-          { id: "m3-6", name: "三纵六横现场管理标识牌", desc: "空间轴线与标准化管理基准", price: 500 },
-          { id: "m3-7", name: "临时功能区整面门贴(卫浴/办公)", desc: "卫生间(500)+办公室(500)", price: 1000 },
-          { id: "m3-8", name: "临时用水点(洗手池)标识牌", desc: "节约用水与防溢水规范提示", price: 500 },
-          { id: "m3-9", name: "临时隔离带、隔离板及仓库标识", desc: "隔离设施(500)+临时仓库(500)", price: 1000 },
-          { id: "m3-10", name: "专项安全警示标识(高空/防滑/设备)", desc: "高空/地下室/重型设备(@500)", price: 1500 },
-          { id: "m3-11", name: "消防器材与临时用电安全标识", desc: "消防点(500)+临时用电(500)", price: 1000 },
-          { id: "m3-12", name: "应急救援流程与责任公示牌", desc: "突发响应机制与安全员联络", price: 800 }
-        ]
-      },
-      {
-        id: "m4",
-        code: "MODULE 04",
-        title: "工艺与进度可视化包",
-        fullTitle: "模块四：工艺与进度可视化包（透明施工 · 签单信任资产）",
-        subtitle: "透明施工证据，转化签单信任资产",
-        tip: "* 支持可替换项目信息插槽设计，一次定制即可长期复用于公司所有在建工地",
-        items: [
-          { id: "m4-1", name: "六大通用安全禁令与通行标识组", desc: "禁烟/安全帽/危险区/儿童禁入等", price: 1500 },
-          { id: "m4-2", name: "全工种材料分区堆放与工艺说明牌", desc: "水/电/木/瓦/油/废料六区规范", price: 1000 },
-          { id: "m4-3", name: "五大工程节点验收标识牌", desc: "水电木瓦油阶段签字验收卡", price: 500 },
-          { id: "m4-4", name: "项目总进度核心公示看板（主视觉）", desc: "全周期工期节点与透明追踪", price: 1500 },
-          { id: "m4-5", name: "分区域施工进度标识牌", desc: "各空间独立工序推进状态卡", price: 800 },
-          { id: "m4-6", name: "项目服务团队架构标识牌", desc: "设计师/管家/工长责任到人", price: 800 },
-          { id: "m4-7", name: "工地管理制度与效果图展示看板", desc: "制度牌(800)+效果图展示(1000)", price: 1800 }
-        ]
-      }
-    ];
-
-    const ALL_ITEMS = QUOTATION_DATA.flatMap(m => m.items.map(it => ({ ...it, moduleId: m.id, moduleTitle: m.title })));
-    const FULL_RAW_TOTAL = ALL_ITEMS.reduce((sum, it) => sum + it.price, 0); // 39500
-    const FULL_BUNDLE_PRICE = 32600;
-    const FULL_BUNDLE_DISCOUNT = FULL_RAW_TOTAL - FULL_BUNDLE_PRICE; // 6900
-
-    const selectedIds = new Set(ALL_ITEMS.map(it => it.id));
-
-    const formatCNY = (n) => "¥ " + Number(n).toLocaleString("zh-CN");
-
-    function renderOverview() {
-      const grid = document.getElementById("overviewGrid");
-      grid.innerHTML = QUOTATION_DATA.map(mod => {
-        const sub = mod.items.reduce((s, x) => s + x.price, 0);
-        return `
-          <div class="mod-card" data-card-mod="${mod.id}">
-            <div class="mod-tag">${mod.code}</div>
-            <h3>${mod.title}</h3>
-            <p>${mod.subtitle}</p>
-            <div class="mod-stat">
-              <span class="price num">${mod.items.length} 项 · ${formatCNY(sub)}</span>
-              <span class="picked num" id="cardPicked-${mod.id}">已选 ${mod.items.length}/${mod.items.length}</span>
-            </div>
-          </div>
-        `;
-      }).join("");
-    }
-
-    function renderModules() {
-      const grid = document.getElementById("modulesGrid");
-      grid.innerHTML = QUOTATION_DATA.map(mod => {
-        const sub = mod.items.reduce((s, x) => s + x.price, 0);
-        return `
-          <article class="module-panel" id="panel-${mod.id}" data-mod="${mod.id}">
-            <div class="panel-head">
-              <div class="panel-head-title">${mod.fullTitle}</div>
-              <div class="panel-head-right">
-                <span class="panel-subtotal num" id="sub-${mod.id}">已选 ${formatCNY(sub)}</span>
-                <button class="mini-toggle" data-toggle-mod="${mod.id}">全选/取消</button>
-              </div>
-            </div>
-            <div class="item-table-head">
-              <span>选</span>
-              <span>交付设计细项</span>
-              <span style="text-align:right;">核心功能 / 场景</span>
-              <span style="text-align:right;">单价(元)</span>
-            </div>
-            ${mod.items.map(item => `
-              <label class="item-row ${selectedIds.has(item.id) ? "selected" : ""}" data-row-id="${item.id}">
-                <input type="checkbox" data-item-id="${item.id}" ${selectedIds.has(item.id) ? "checked" : ""} />
-                <span class="item-name">${item.name}</span>
-                <span class="item-desc">${item.desc}</span>
-                <span class="item-price num">${item.price.toLocaleString("zh-CN")}</span>
-              </label>
-            `).join("")}
-            <div class="panel-tip">${mod.tip}</div>
-          </article>
-        `;
-      }).join("");
-    }
-
-    function updateCalculations() {
-      const pickedItems = ALL_ITEMS.filter(it => selectedIds.has(it.id));
-      const count = pickedItems.length;
-      const rawTotal = pickedItems.reduce((s, it) => s + it.price, 0);
-      const isFullBundle = count === ALL_ITEMS.length;
-      const discount = isFullBundle ? FULL_BUNDLE_DISCOUNT : 0;
-      const finalTotal = rawTotal - discount;
-
-      QUOTATION_DATA.forEach(mod => {
-        const modPicked = mod.items.filter(it => selectedIds.has(it.id));
-        const modSum = modPicked.reduce((s, it) => s + it.price, 0);
-        const badge = document.getElementById(`cardPicked-${mod.id}`);
-        const subEl = document.getElementById(`sub-${mod.id}`);
-        if (badge) badge.textContent = `已选 ${modPicked.length}/${mod.items.length}`;
-        if (subEl) subEl.textContent = `已选 ${formatCNY(modSum)}`;
-      });
-
-      document.querySelectorAll(".item-row").forEach(row => {
-        const id = row.getAttribute("data-row-id");
-        row.classList.toggle("selected", selectedIds.has(id));
-      });
-
-      document.getElementById("sumCount").textContent = `${count} 项`;
-      document.getElementById("sumRaw").textContent = formatCNY(rawTotal);
-      document.getElementById("sumDiscount").textContent = discount > 0 ? `- ${formatCNY(discount)}` : "¥ 0";
-      document.getElementById("sumFinal").textContent = formatCNY(finalTotal);
-
-      const hint = document.getElementById("bundleHint");
-      if (isFullBundle) {
-        hint.className = "bundle-hint full-bundle";
-        hint.innerHTML = "已勾选全部四大模块，正在享受 <strong>¥32,600</strong> 整包组合优惠价（已立减 ¥6,900，含 4 项专属免费增值交付）。";
-      } else {
-        hint.className = "bundle-hint";
-        hint.innerHTML = `当前为灵活组合计费（共 ${count} 项）。全选全部四大模块可触发 <strong>¥32,600</strong> 整包组合优惠价（较 ¥39,500 立省 ¥6,900）。`;
-      }
-
-      document.getElementById("stickyCount").textContent = count;
-      document.getElementById("stickyRaw").textContent = formatCNY(rawTotal);
-      document.getElementById("stickyFinal").textContent = formatCNY(finalTotal);
-    }
-
-    function openModal() {
-      const pickedItems = ALL_ITEMS.filter(it => selectedIds.has(it.id));
-      const rawTotal = pickedItems.reduce((s, it) => s + it.price, 0);
-      const isFullBundle = pickedItems.length === ALL_ITEMS.length;
-      const discount = isFullBundle ? FULL_BUNDLE_DISCOUNT : 0;
-      const finalTotal = rawTotal - discount;
-
-      const body = document.getElementById("modalBody");
-      document.getElementById("copyFeedback").textContent = "";
-
-      if (pickedItems.length === 0) {
-        body.innerHTML = `<p style="color:#78756E;text-align:center;padding:24px 0;">当前尚未勾选任何项目，请先在清单中选择所需设计条目。</p>`;
-      } else {
-        body.innerHTML = `
-          ${pickedItems.map((it, idx) => `
-            <div class="picked-list-item">
-              <span>${idx + 1}. <strong>${it.name}</strong> <small style="color:#78756E;">（${it.moduleTitle}）</small></span>
-              <span class="num" style="font-weight:600;">${formatCNY(it.price)}</span>
-            </div>
-          `).join("")}
-          <div style="margin-top:14px;padding-top:12px;border-top:2px solid #1E2022;font-size:13.5px;">
-            <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
-              <span>已选项目合计（${pickedItems.length} 项）：</span>
-              <span class="num">${formatCNY(rawTotal)}</span>
-            </div>
-            ${discount > 0 ? `
-              <div style="display:flex;justify-content:space-between;margin-bottom:6px;color:#C86D3B;">
-                <span>整包组合减免：</span>
-                <span class="num">- ${formatCNY(discount)}</span>
-              </div>
-            ` : ""}
-            <div style="display:flex;justify-content:space-between;font-size:16px;font-weight:700;color:#C86D3B;">
-              <span>预估设计费用（不含税）：</span>
-              <span class="num">${formatCNY(finalTotal)}</span>
-            </div>
-          </div>
-        `;
-      }
-      document.getElementById("modalBackdrop").classList.add("open");
-    }
-
-    function buildPlainTextSummary() {
-      const pickedItems = ALL_ITEMS.filter(it => selectedIds.has(it.id));
-      const rawTotal = pickedItems.reduce((s, it) => s + it.price, 0);
-      const isFullBundle = pickedItems.length === ALL_ITEMS.length;
-      const discount = isFullBundle ? FULL_BUNDLE_DISCOUNT : 0;
-      const finalTotal = rawTotal - discount;
-
-      const lines = [
-        "【上海亭外品牌设计有限公司 · 品牌全案与精工工地形象升级报价单】",
-        "报价有效期：2027年01月 - 12月（不含税）",
-        "----------------------------------------",
-        ...pickedItems.map((it, idx) => `${idx + 1}. ${it.name}（${it.moduleTitle}）— ${formatCNY(it.price)}`),
-        "----------------------------------------",
-        `已选项目：${pickedItems.length} 项`,
-        `单项累计：${formatCNY(rawTotal)}`,
-        ...(discount > 0 ? [`整包组合减免：- ${formatCNY(discount)}`] : []),
-        `预估设计费（不含税）：${formatCNY(finalTotal)}`
+    (function () {
+      // 在下方 img: "" 中填入你上传到 images/ 文件夹的图片路径，例如 img: "images/cabinets.jpg"
+      var MODULES = [
+        {
+          id: "m1",
+          code: "MODULE 01",
+          name: "门户与邻里信任包",
+          fullName: "模块一：门户与邻里信任包",
+          desc: "建立第一眼体面，缓和社区摩擦",
+          tip: "* 含商务办公物料与入户公区触点统一视觉规范及温情文案适配",
+          items: [
+            { id: "m1-1", name: "合同书封面设计", sub: "签约仪式感与法务质感", price: 1000, img: "1.png" },
+            { id: "m1-2", name: "报价单封面设计", sub: "预算提案专业度建立", price: 1000, img: "2.png" },
+            { id: "m1-3", name: "设计方案PPT首尾页", sub: "全案汇报统一视觉门面", price: 1000, img: "" },
+            { id: "m1-4", name: "施工图纸封面", sub: "工程交底与图册归档规范", price: 1000, img: "" },
+            { id: "m1-5", name: "团队工牌设计", sub: "设计师/项目经理身份标识", price: 500, img: "" },
+            { id: "m1-6", name: "定制量房本设计", sub: "首次上门勘测专业道具", price: 1000, img: "" },
+            { id: "m1-7", name: "品牌文件袋设计", sub: "合同/验收单据收纳交付", price: 1000, img: "" },
+            { id: "m1-8", name: "品牌手提袋设计", sub: "客户资料/伴手礼体面传递", price: 1000, img: "" },
+            { id: "m1-9", name: "楼道(公区)/电梯/消防通道保护", sub: "邻里致歉提示与公区防刮", price: 1500, img: "" },
+            { id: "m1-10", name: "大门外墙与入户门形象防护", sub: "门外墙(1000)+入户门(1000)", price: 2000, img: "" },
+            { id: "m1-11", name: "开工仪式主背景视觉设计", sub: "品牌定制开工合影视觉墙", price: 1500, img: "kaigong.png" }
+          ]
+        },
+        {
+          id: "m2",
+          code: "MODULE 02",
+          name: "全屋成品与空间防护包",
+          fullName: "模块二：全屋成品与空间防护包",
+          desc: "先护家再动工，降低磕碰与赔付",
+          tip: "* 覆盖从硬装进场至软装安装全周期成品防损触点，减少返工纠纷",
+          items: [
+            { id: "m2-1", name: "室内地面专属保护膜设计", sub: "地砖/木地板满铺防刮标识", price: 1500, img: "dimo.png" },
+            { id: "m2-2", name: "门窗玻璃抗UV保护膜设计", sub: "外窗品牌露出与防飞溅保护", price: 1000, img: "" },
+            { id: "m2-3", name: "户外地面保护（大门至入户）", sub: "庭院/入户动线专属防污铺装", price: 1000, img: "" },
+            { id: "m2-4", name: "电梯井及楼梯间立体保护", sub: "电梯井(500)+楼梯保护(500)", price: 1000, img: "" },
+            { id: "m2-5", name: "墙体阳角防撞护角条设计", sub: "L型高频搬运通道防磕碰", price: 500, img: "" },
+            { id: "m2-6", name: "门槛石专用保护条设计", sub: "过门石防重物碾压破损", price: 500, img: "" },
+            { id: "m2-7", name: "防撞门把手与缓冲防撞贴", sub: "门把手(500)+防撞贴(500)", price: 1000, img: "" },
+            { id: "m2-8", name: "家具/橱柜防尘保护膜", sub: "成品家具与定制柜体全包覆", price: 500, img: "" },
+            { id: "m2-9", name: "燃气表、暖气片专属保护罩", sub: "设备防尘且保持表盘可视", price: 500, img: "" },
+            { id: "m2-10", name: "下水及线管专用管堵保护", sub: "防异物堵塞与防臭密封标识", price: 300, img: "" },
+            { id: "m2-11", name: "定制粘贴胶带/警示带/水电标识线", sub: "接缝密封与1米水平控制线", price: 1000, img: "" }
+          ]
+        },
+        {
+          id: "m3",
+          code: "MODULE 03",
+          name: "现场秩序与安全管控包",
+          fullName: "模块三：现场秩序与安全管控包",
+          desc: "标准化工地规范，严守安全红线",
+          tip: "* 统一红/绿/黑国标与品牌双语色阶，涵盖禁烟、佩戴安全帽、结构改造危险、儿童禁入及应急通道提示",
+          items: [
+            { id: "m3-1", name: "工地办公室四柜系统立面贴", sub: "文件/陈列/展示/生活柜(@500)", price: 2000, img: "" },
+            { id: "m3-2", name: "施工团队工服、马甲及安全帽VI", sub: "全套劳保着装品牌印花规范", price: 1500, img: "" },
+            { id: "m3-3", name: "工地临时办公桌布设计", sub: "现场图纸审阅与洽谈桌面", price: 500, img: "" },
+            { id: "m3-4", name: "移动式A字形安全警示牌", sub: "湿滑/施工作业动态警示", price: 500, img: "" },
+            { id: "m3-5", name: "分类临时垃圾桶视觉标识", sub: "建筑/生活垃圾日清分类指引", price: 500, img: "" },
+            { id: "m3-6", name: "三纵六横现场管理标识牌", sub: "空间轴线与标准化管理基准", price: 500, img: "" },
+            { id: "m3-7", name: "临时功能区整面门贴(卫浴/办公)", sub: "卫生间(500)+办公室(500)", price: 1000, img: "" },
+            { id: "m3-8", name: "临时用水点(洗手池)标识牌", sub: "节约用水与防溢水规范提示", price: 500, img: "" },
+            { id: "m3-9", name: "临时隔离带、隔离板及仓库标识", sub: "隔离设施(500)+临时仓库(500)", price: 1000, img: "" },
+            { id: "m3-10", name: "专项安全警示标识(高空/防滑/设备)", sub: "高空/地下室/重型设备(@500)", price: 1500, img: "" },
+            { id: "m3-11", name: "消防器材与临时用电安全标识", sub: "消防点(500)+临时用电(500)", price: 1000, img: "" },
+            { id: "m3-12", name: "应急救援流程与责任公示牌", sub: "突发响应机制与安全员联络", price: 800, img: "" }
+          ]
+        },
+        {
+          id: "m4",
+          code: "MODULE 04",
+          name: "工艺与进度可视化包",
+          fullName: "模块四：工艺与进度可视化包",
+          desc: "透明施工证据，转化签单信任资产",
+          tip: "* 支持可替换项目信息插槽设计，一次定制即可长期复用于公司所有在建工地",
+          items: [
+            { id: "m4-1", name: "六大通用安全禁令与通行标识组", sub: "禁烟/安全帽/危险区/儿童禁入等", price: 1500, img: "" },
+            { id: "m4-2", name: "全工种材料分区堆放与工艺说明牌", sub: "水/电/木/瓦/油/废料六区规范", price: 1000, img: "" },
+            { id: "m4-3", name: "五大工程节点验收标识牌", sub: "水电木瓦油阶段签字验收卡", price: 500, img: "" },
+            { id: "m4-4", name: "项目总进度核心公示看板（主视觉）", sub: "全周期工期节点与透明追踪", price: 1500, img: "" },
+            { id: "m4-5", name: "分区域施工进度标识牌", sub: "各空间独立工序推进状态卡", price: 800, img: "" },
+            { id: "m4-6", name: "项目服务团队架构标识牌", sub: "设计师/管家/工长责任到人", price: 800, img: "" },
+            { id: "m4-7", name: "工地管理制度与效果图展示看板", sub: "制度牌(800)+效果图展示(1000)", price: 1800, img: "" }
+          ]
+        }
       ];
-      return lines.join("\n");
-    }
 
-    renderOverview();
-    renderModules();
-    updateCalculations();
-
-    // 勾选事件委托
-    document.getElementById("modulesGrid").addEventListener("change", (e) => {
-      if (e.target.matches('input[type="checkbox"][data-item-id]')) {
-        const id = e.target.getAttribute("data-item-id");
-        if (e.target.checked) selectedIds.add(id);
-        else selectedIds.delete(id);
-        updateCalculations();
+      var ALL = [];
+      for (var i = 0; i < MODULES.length; i++) {
+        for (var j = 0; j < MODULES[i].items.length; j++) {
+          var it = MODULES[i].items[j];
+          ALL.push({
+            id: it.id,
+            name: it.name,
+            sub: it.sub,
+            price: it.price,
+            img: it.img || "",
+            modId: MODULES[i].id,
+            modName: MODULES[i].name
+          });
+        }
       }
-    });
 
-    // 模块内全选/取消
-    document.getElementById("modulesGrid").addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-toggle-mod]");
-      if (!btn) return;
-      e.preventDefault();
-      e.stopPropagation();
-      const modId = btn.getAttribute("data-toggle-mod");
-      const mod = QUOTATION_DATA.find(m => m.id === modId);
-      const allSelected = mod.items.every(it => selectedIds.has(it.id));
-      mod.items.forEach(it => {
-        if (allSelected) selectedIds.delete(it.id);
-        else selectedIds.add(it.id);
-      });
-      document.querySelectorAll(`#panel-${modId} input[type="checkbox"]`).forEach(cb => {
-        cb.checked = !allSelected;
-      });
-      updateCalculations();
-    });
+      var FULL_RAW = 39500;
+      var FULL_BUNDLE = 32600;
+      var FULL_DISC = FULL_RAW - FULL_BUNDLE;
 
-    // 模块筛选
-    document.getElementById("filterGroup").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-filter]");
-      if (!btn) return;
-      const filter = btn.getAttribute("data-filter");
-      document.querySelectorAll("#filterGroup button[data-filter]").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      document.querySelectorAll(".module-panel").forEach(panel => {
-        const mod = panel.getAttribute("data-mod");
-        panel.classList.toggle("hidden", filter !== "all" && filter !== mod);
-      });
-    });
-
-    // 全选 / 清空
-    function setAllSelected(val) {
-      selectedIds.clear();
-      if (val) ALL_ITEMS.forEach(it => selectedIds.add(it.id));
-      document.querySelectorAll('#modulesGrid input[type="checkbox"]').forEach(cb => {
-        cb.checked = val;
-      });
-      updateCalculations();
-    }
-
-    document.getElementById("btnSelectAll").addEventListener("click", () => setAllSelected(true));
-    document.getElementById("btnClearAll").addEventListener("click", () => setAllSelected(false));
-    document.getElementById("stickyClear").addEventListener("click", () => setAllSelected(false));
-
-    // 弹窗控制
-    document.getElementById("btnPreview").addEventListener("click", openModal);
-    document.getElementById("stickyPreview").addEventListener("click", openModal);
-    document.getElementById("modalClose").addEventListener("click", () => {
-      document.getElementById("modalBackdrop").classList.remove("open");
-    });
-    document.getElementById("modalBackdrop").addEventListener("click", (e) => {
-      if (e.target.id === "modalBackdrop") {
-        e.currentTarget.classList.remove("open");
+      var checkedMap = {};
+      for (var k = 0; k < ALL.length; k++) {
+        checkedMap[ALL[k].id] = true;
       }
-    });
 
-    document.getElementById("btnCopyText").addEventListener("click", async () => {
-      const text = buildPlainTextSummary();
-      const fb = document.getElementById("copyFeedback");
-      try {
-        await navigator.clipboard.writeText(text);
-        fb.textContent = "已复制报价文本，可直接发给客户！";
-      } catch {
-        fb.textContent = "请手动选择或使用打印/另存 PDF。";
+      function fmt(num) {
+        return "¥ " + Number(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
       }
-    });
-  </script>
-</body>
-</html>
+
+      function buildOverview() {
+        var html = "";
+        for (var i = 0; i < MODULES.length; i++) {
+          var m = MODULES[i];
+          var total = 0;
+          for (var j = 0; j < m.items.length; j++) total += m.items[j].price;
+          html +=
+            '<div class="ov-card">' +
+              '<div class="ov-top"><span class="ov-code">' + m.code + '</span><span class="ov-badge" id="ovBadge-' + m.id + '">已选 ' + m.items.length + '/' + m.items.length + '</span></div>' +
+              '<div class="ov-name">' + m.name + '</div>' +
+              '<div class="ov-desc">' + m.desc + '</div>' +
+              '<div class="ov-price">' + m.items.length + ' 项 · ' + fmt(total) + '</div>' +
+            '</div>';
+        }
+        document.getElementById("overviewList").innerHTML = html;
+      }
+
+      function buildModules() {
+        var html = "";
+        for (var i = 0; i < MODULES.length; i++) {
+          var m = MODULES[i];
+          var total = 0;
+          for (var j = 0; j < m.items.length; j++) total += m.items[j].price;
+
+          html +=
+            '<div class="mod-panel" id="panel-' + m.id + '">' +
+              '<div class="mod-head">' +
+                '<div class="mod-head-title">' + m.fullName + '</div>' +
+                '<div class="mod-head-bar">' +
+                  '<span class="mod-sub" id="modSub-' + m.id + '">已选 ' + fmt(total) + '</span>' +
+                  '<button type="button" class="mod-all-btn" data-mod-toggle="' + m.id + '">全选 / 取消</button>' +
+                '</div>' +
+              '</div>';
+
+          for (var j = 0; j < m.items.length; j++) {
+            var item = m.items[j];
+            var isSel = !!checkedMap[item.id];
+            var thumbHtml = item.img
+              ? '<div class="thumb-wrap" data-preview-img="' + item.img + '" data-preview-title="' + item.name + '"><img src="' + item.img + '" alt="' + item.name + '" /><span class="thumb-badge">示意</span></div>'
+              : "";
+
+            html +=
+              '<div class="select-item' + (isSel ? " is-checked" : "") + '" data-toggle-id="' + item.id + '">' +
+                '<div class="item-l">' +
+                  '<div class="custom-box" id="box-' + item.id + '">' + (isSel ? "✓" : "") + '</div>' +
+                  '<div>' +
+                    '<span class="item-title">' + item.name + '</span>' +
+                    '<span class="item-sub">' + item.sub + '</span>' +
+                  '</div>' +
+                '</div>' +
+                '<div class="item-r">' +
+                  thumbHtml +
+                  '<div class="item-amt">' + fmt(item.price) + '</div>' +
+                '</div>' +
+              '</div>';
+          }
+
+          html += '<div class="mod-foot-tip">' + m.tip + '</div></div>';
+        }
+        document.getElementById("modulesContainer").innerHTML = html;
+      }
+
+      function refreshAll() {
+        var count = 0;
+        var raw = 0;
+
+        for (var i = 0; i < ALL.length; i++) {
+          var item = ALL[i];
+          var sel = !!checkedMap[item.id];
+          if (sel) {
+            count++;
+            raw += item.price;
+          }
+          var row = document.querySelector('[data-toggle-id="' + item.id + '"]');
+          var box = document.getElementById("box-" + item.id);
+          if (row) row.className = sel ? "select-item is-checked" : "select-item";
+          if (box) box.innerHTML = sel ? "✓" : "";
+        }
+
+        for (var mIdx = 0; mIdx < MODULES.length; mIdx++) {
+          var mod = MODULES[mIdx];
+          var mCnt = 0;
+          var mSum = 0;
+          for (var x = 0; x < mod.items.length; x++) {
+            if (checkedMap[mod.items[x].id]) {
+              mCnt++;
+              mSum += mod.items[x].price;
+            }
+          }
+          var badge = document.getElementById("ovBadge-" + mod.id);
+          var sub = document.getElementById("modSub-" + mod.id);
+          if (badge) badge.innerHTML = "已选 " + mCnt + "/" + mod.items.length;
+          if (sub) sub.innerHTML = "已选 " + fmt(mSum);
+        }
+
+        var isFull = count === ALL.length;
+        var disc = isFull ? FULL_DISC : 0;
+        var finalPrice = raw - disc;
+
+        document.getElementById("sumCount").innerHTML = count + " 项";
+        document.getElementById("sumRaw").innerHTML = fmt(raw);
+        document.getElementById("sumDiscount").innerHTML = disc > 0 ? "- " + fmt(disc) : "¥ 0";
+        document.getElementById("sumFinal").innerHTML = fmt(finalPrice);
+
+        var noteEl = document.getElementById("sumNote");
+        if (isFull) {
+          noteEl.className = "sum-note is-full";
+          noteEl.innerHTML = "已勾选全部四大模块，正在享受 <strong>¥32,600</strong> 整包组合优惠价（已立减 ¥6,900，含 4 项专属免费增值交付）。";
+        } else {
+          noteEl.className = "sum-note";
+          noteEl.innerHTML = "当前为灵活组合计费（共 " + count + " 项）。全选全部四大模块可触发 <strong>¥32,600</strong> 整包组合优惠价（较 ¥39,500 立省 ¥6,900）。";
+        }
+
+        document.getElementById("barCount").innerHTML = count;
+        document.getElementById("barRaw").innerHTML = fmt(raw);
+        document.getElementById("barFinal").innerHTML = fmt(finalPrice);
+      }
+
+      function getSummaryText() {
+        var picked = [];
+        var raw = 0;
+        for (var i = 0; i < ALL.length; i++) {
+          if (checkedMap[ALL[i].id]) {
+            picked.push(ALL[i]);
+            raw += ALL[i].price;
+          }
+        }
+        var isFull = picked.length === ALL.length;
+        var disc = isFull ? FULL_DISC : 0;
+        var finalPrice = raw - disc;
+
+        var lines = [
+          "【上海亭外品牌设计有限公司 · 品牌全案与精工工地形象升级报价单】",
+          "报价有效期：2027年01月 - 12月（不含税）",
+          "----------------------------------------"
+        ];
+        for (var j = 0; j < picked.length; j++) {
+          lines.push((j + 1) + ". " + picked[j].name + "（" + picked[j].modName + "）— " + fmt(picked[j].price));
+        }
+        lines.push("----------------------------------------");
+        lines.push("已选项目：" + picked.length + " 项");
+        lines.push("单项累计：" + fmt(raw));
+        if (disc > 0) lines.push("整包组合减免：- " + fmt(disc));
+        lines.push("预估设计费（不含税）：" + fmt(finalPrice));
+        return lines.join("\n");
+      }
+
+      function showSheet() {
+        var picked = [];
+        var raw = 0;
+        for (var i = 0; i < ALL.length; i++) {
+          if (checkedMap[ALL[i].id]) {
+            picked.push(ALL[i]);
+            raw += ALL[i].price;
+          }
+        }
+        var isFull = picked.length === ALL.length;
+        var disc = isFull ? FULL_DISC : 0;
+        var finalPrice = raw - disc;
+
+        document.getElementById("copyMsg").innerHTML = "";
+        var bodyHtml = "";
+
+        if (picked.length === 0) {
+          bodyHtml = '<p style="text-align:center;color:#78756E;padding:24px 0;">当前尚未勾选任何项目，请返回勾选所需条目。</p>';
+        } else {
+          for (var j = 0; j < picked.length; j++) {
+            bodyHtml +=
+              '<div class="picked-row">' +
+                '<span>' + (j + 1) + '. <strong>' + picked[j].name + '</strong> <small style="color:#78756E;">(' + picked[j].modName + ')</small></span>' +
+                '<strong style="white-space:nowrap;">' + fmt(picked[j].price) + '</strong>' +
+              '</div>';
+          }
+          bodyHtml +=
+            '<div style="margin-top:12px;padding-top:10px;border-top:2px solid #1E2022;">' +
+              '<div style="display:flex;justify-content:space-between;margin-bottom:5px;"><span>已选项目合计（' + picked.length + ' 项）：</span><span>' + fmt(raw) + '</span></div>' +
+              (disc > 0 ? '<div style="display:flex;justify-content:space-between;margin-bottom:5px;color:#C86D3B;"><span>整包组合减免：</span><span>- ' + fmt(disc) + '</span></div>' : '') +
+              '<div style="display:flex;justify-content:space-between;font-size:16px;font-weight:700;color:#C86D3B;"><span>预估设计费用（不含税）：</span><span>' + fmt(finalPrice) + '</span></div>' +
+            '</div>' +
+            '<textarea class="copy-area" id="plainTextArea" readonly>' + getSummaryText() + '</textarea>';
+        }
+
+        document.getElementById("sheetBody").innerHTML = bodyHtml;
+        document.getElementById("sheetMask").className = "sheet-mask show";
+      }
+
+      buildOverview();
+      buildModules();
+      refreshAll();
+
+      // 点击事件：支持查看缩略大图、模块全选/取消、单项勾选
+      document.getElementById("modulesContainer").addEventListener("click", function (e) {
+        var thumb = e.target.closest("[data-preview-img]");
+        if (thumb) {
+          e.stopPropagation();
+          var src = thumb.getAttribute("data-preview-img");
+          var title = thumb.getAttribute("data-preview-title");
+          document.getElementById("lightboxImg").src = src;
+          document.getElementById("lightboxCaption").innerHTML = title + " · 设计效果示意";
+          document.getElementById("imgLightbox").className = "img-lightbox show";
+          return;
+        }
+
+        var modBtn = e.target.closest("[data-mod-toggle]");
+        if (modBtn) {
+          var mId = modBtn.getAttribute("data-mod-toggle");
+          var targetMod = null;
+          for (var i = 0; i < MODULES.length; i++) {
+            if (MODULES[i].id === mId) targetMod = MODULES[i];
+          }
+          if (targetMod) {
+            var allOn = true;
+            for (var j = 0; j < targetMod.items.length; j++) {
+              if (!checkedMap[targetMod.items[j].id]) allOn = false;
+            }
+            for (var k = 0; k < targetMod.items.length; k++) {
+              checkedMap[targetMod.items[k].id] = !allOn;
+            }
+            refreshAll();
+          }
+          return;
+        }
+
+        var row = e.target.closest("[data-toggle-id]");
+        if (row) {
+          var itemId = row.getAttribute("data-toggle-id");
+          checkedMap[itemId] = !checkedMap[itemId];
+          refreshAll();
+        }
+      });
+
+      // 关闭大图预览
+      document.getElementById("lightboxClose").addEventListener("click", function () {
+        document.getElementById("imgLightbox").className = "img-lightbox";
+      });
+      document.getElementById("imgLightbox").addEventListener("click", function (e) {
+        if (e.target.id === "imgLightbox") {
+          document.getElementById("imgLightbox").className = "img-lightbox";
+        }
+      });
+
+      // 模块筛选
+      document.getElementById("filterRow").addEventListener("click", function (e) {
+        var btn = e
